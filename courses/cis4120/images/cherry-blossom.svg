@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 1140">
+  <defs>
+    <path id="petal" d="M0 4 C-45-17-99-92-77-161 Q-59-211-12-205 L0-179 Q3-175 7-181 L22-205 C75-207 103-151 80-88 Q59-28 0 4Z"/>
+    <g id="stamens" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round">
+      <path d="M0 0 Q-8-30-4-62 M0 0 Q12-28 30-43"/>
+      <path d="M-4-62h0 M30-43h0" stroke-width="14"/>
+    </g>
+    <g id="blossom">
+      <use href="#petal"/>
+      <use href="#petal" transform="rotate(72)"/>
+      <use href="#petal" transform="rotate(144)"/>
+      <use href="#petal" transform="rotate(216)"/>
+      <use href="#petal" transform="rotate(288)"/>
+      <use href="#stamens"/>
+      <use href="#stamens" transform="rotate(72)"/>
+      <use href="#stamens" transform="rotate(144)"/>
+      <use href="#stamens" transform="rotate(216)"/>
+      <use href="#stamens" transform="rotate(288)"/>
+    </g>
+  </defs>
+  <g fill="#FA9DB5">
+    <use href="#blossom" transform="translate(179 217) rotate(-19) scale(.76)"/>
+    <use href="#blossom" transform="translate(378 381) rotate(12) scale(.31)" opacity=".7"/>
+    <use href="#petal" transform="translate(268 495) rotate(-39) scale(.21 .29)"/>
+    <use href="#petal" transform="translate(121 621) rotate(53) scale(.16 .21)"/>
+    <use href="#blossom" transform="translate(285 815) rotate(33) scale(.49)" opacity=".85"/>
+    <use href="#petal" transform="translate(395 1010) rotate(-121) scale(.19 .27)"/>
+    <use href="#petal" transform="translate(156 1052) rotate(27) scale(.24 .3)"/>
+  </g>
+</svg>
